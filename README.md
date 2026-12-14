@@ -42,6 +42,7 @@ Just a list of Awesome Alt Langs to check out:
 * [Passerine](https://github.com/vrtbl/passerine) - A small extensible programming language designed for concise expression with little code.
 * [Pharo](https://pharo.org) - a pure object-oriented programming language and a powerful environment, focused on simplicity and immediate feedback.
 * [picolisp](https://picolisp.com) - a programming language, or really a programming system, including a built-in database engine and a GUI system! It's simple and lightweight and encourages clean, concise code.
+* [Plenty](https://plentylang.org) - a general-purpose programming language, statically compiled, inspired by Python and Rust, fast compiler and a large standard library
 * [pony](https://www.ponylang.io/) - an open-source, object-oriented, actor-model, capabilities-secure, high-performance programming language.
 * [pyret](https://pyret.org) - a programming language designed to serve as an outstanding choice for programming education while exploring the confluence of scripting and functional programming.
 * [red](https://www.red-lang.org/) - a next-gen programming language, strongly inspired by REBOL.
