@@ -19,6 +19,7 @@ Just a list of Awesome Alt Langs to check out:
 * [Faber](https://faberlang.dev/) - an experimental, statically typed language for coding agents and human authors, with a mechanical grammar; the same program reads in eight human languages and compiles to Rust, TypeScript, Go, Swift and more.
 * [Felix](http://felix-lang.github.io/felix/) -  an advanced, statically typed, high performance scripting language with native C++ embedding.
 * [Fennel](https://fennel-lang.org) - Fennel is a programming language that brings together the speed, simplicity, and reach of Lua with the flexibility of a lisp syntax and macro system.
+* [fid](https://fid-lang.org) - a self-hosted systems language with ownership instead of a garbage collector; capabilities, effects, memory budgets and safety annotations checked at compile time; one binary builds native Windows and Linux executables with no C toolchain.
 * [flix](https://flix.dev/) - a statically typed functional, imperative, and logic programming language with advanced features that compiles to JVM bytecode.
 * [Futhark](https://futhark-lang.org/) - high-performance purely functional data-parallel array programming.
 * [Gerbil Scheme](https://cons.io/) - Gerbil is a meta-dialect of Scheme with post-modern features
